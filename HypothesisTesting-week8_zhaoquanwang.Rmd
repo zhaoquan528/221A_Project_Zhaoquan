@@ -6,6 +6,8 @@ output: html_document
 ## 1. Load the processed data
 
 ```{r load}
+
+###JK: Good work! Nothing to revise :) ###
 # Open the project's .Rproj file before running chunks.
 h1Data <- read.csv("Data/processed_data/h1Data.csv")
 h2Data <- read.csv("Data/processed_data/h2Data.csv")
